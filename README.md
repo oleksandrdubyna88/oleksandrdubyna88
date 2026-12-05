@@ -122,6 +122,7 @@ to the public file holding the raw data.
 ## Recent releases
 
 <!-- releases:start -->
+- [dew_flow_connect_other_ais · extension-v2.3.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v2.3.0) — 2026-12-04
 - [dew_flow_creds_for_devs · extension-v1.25.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.25.0) — 2026-12-03
 - [dew_flow_creds_for_devs · mcp-v0.12.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/mcp-v0.12.0) — 2026-12-03
 - [dew_flow_creds_for_devs · cli-v0.6.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/cli-v0.6.0) — 2026-12-03
@@ -129,7 +130,6 @@ to the public file holding the raw data.
 - [dew_flow_creds_for_devs · extension-v1.24.2](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.24.2) — 2026-11-27
 - [dew_flow_connect_other_ais · extension-v2.2.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v2.2.0) — 2026-11-27
 - [dew_flow_connect_other_ais · extension-v2.1.1](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v2.1.1) — 2026-11-27
-- [dew_flow_creds_for_devs · extension-v1.24.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.24.1) — 2026-11-27
 <!-- releases:end -->
 
 <sub>The eight newest across the public repositories; the full list is in [releases.md](releases.md).
