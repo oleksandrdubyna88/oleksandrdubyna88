@@ -299,6 +299,8 @@ Every release across the public repositories, refreshed daily by [a workflow](.g
 
 ## dew_flow_creds_for_devs
 
+- [cli-v0.6.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/cli-v0.6.1) — 2026-12-05
+- [extension-v1.26.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.26.0) — 2026-12-05
 - [extension-v1.25.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.25.0) — 2026-12-03
 - [mcp-v0.12.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/mcp-v0.12.0) — 2026-12-03
 - [cli-v0.6.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/cli-v0.6.0) — 2026-12-03
