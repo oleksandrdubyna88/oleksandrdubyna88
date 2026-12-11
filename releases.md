@@ -4,6 +4,8 @@ Every release across the public repositories, refreshed daily by [a workflow](.g
 
 ## dew_flow_connect_other_ais
 
+- [mcp-v2.1.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/mcp-v2.1.0) — 2026-12-11
+- [extension-v2.4.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v2.4.0) — 2026-12-11
 - [extension-v2.3.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v2.3.0) — 2026-12-04
 - [extension-v2.2.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v2.2.0) — 2026-11-27
 - [extension-v2.1.1](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v2.1.1) — 2026-11-27
