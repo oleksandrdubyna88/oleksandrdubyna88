@@ -4,6 +4,10 @@ Every release across the public repositories, refreshed daily by [a workflow](.g
 
 ## dew_flow_connect_other_ais
 
+- [extension-v3.3.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v3.3.0) — 2026-12-31
+- [mcp-v3.3.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/mcp-v3.3.0) — 2026-12-31
+- [extension-v3.2.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v3.2.0) — 2026-12-30
+- [mcp-v3.2.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/mcp-v3.2.0) — 2026-12-30
 - [extension-v3.1.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v3.1.0) — 2026-12-30
 - [mcp-v3.1.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/mcp-v3.1.0) — 2026-12-30
 - [extension-v3.0.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v3.0.0) — 2026-12-29
@@ -311,6 +315,17 @@ Every release across the public repositories, refreshed daily by [a workflow](.g
 
 ## dew_flow_creds_for_devs
 
+- [server-v0.12.2](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/server-v0.12.2) — 2026-12-31
+- [extension-v1.35.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.35.1) — 2026-12-31
+- [mcp-v0.17.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/mcp-v0.17.0) — 2026-12-31
+- [server-v0.12.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/server-v0.12.1) — 2026-12-31
+- [extension-v1.34.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.34.0) — 2026-12-31
+- [cli-v0.7.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/cli-v0.7.1) — 2026-12-30
+- [mcp-v0.16.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/mcp-v0.16.1) — 2026-12-30
+- [extension-v1.33.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.33.0) — 2026-12-30
+- [extension-v1.32.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.32.0) — 2026-12-30
+- [extension-v1.31.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.31.1) — 2026-12-30
+- [cli-v0.7.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/cli-v0.7.0) — 2026-12-30
 - [extension-v1.31.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.31.0) — 2026-12-29
 - [mcp-v0.16.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/mcp-v0.16.0) — 2026-12-29
 - [extension-v1.30.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.30.0) — 2026-12-29
