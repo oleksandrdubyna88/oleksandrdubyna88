@@ -122,14 +122,14 @@ to the public file holding the raw data.
 ## Recent releases
 
 <!-- releases:start -->
+- [dew_flow_creds_for_devs · extension-v1.36.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.36.0) — 2026-12-31
+- [dew_flow_connect_other_ais · extension-v3.4.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v3.4.0) — 2026-12-31
+- [dew_flow_connect_other_ais · mcp-v3.4.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/mcp-v3.4.0) — 2026-12-31
+- [dew_flow_connect_other_ais · extension-v3.3.1](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v3.3.1) — 2026-12-31
+- [dew_flow_connect_other_ais · server-v0.17.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/server-v0.17.0) — 2026-12-31
+- [dew_flow_creds_for_devs · extension-v1.35.2](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.35.2) — 2026-12-31
 - [dew_flow_connect_other_ais · extension-v3.3.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/extension-v3.3.0) — 2026-12-31
 - [dew_flow_connect_other_ais · mcp-v3.3.0](https://github.com/oleksandrdubyna88/dew_flow_connect_other_ais/releases/tag/mcp-v3.3.0) — 2026-12-31
-- [dew_flow_creds_for_devs · server-v0.12.2](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/server-v0.12.2) — 2026-12-31
-- [dew_flow_creds_for_devs · extension-v1.35.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.35.1) — 2026-12-31
-- [dew_flow_creds_for_devs · mcp-v0.17.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/mcp-v0.17.0) — 2026-12-31
-- [dew_flow_creds_for_devs · server-v0.12.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/server-v0.12.1) — 2026-12-31
-- [dew_flow_creds_for_devs · extension-v1.34.0](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/extension-v1.34.0) — 2026-12-31
-- [dew_flow_creds_for_devs · cli-v0.7.1](https://github.com/oleksandrdubyna88/dew_flow_creds_for_devs/releases/tag/cli-v0.7.1) — 2026-12-30
 <!-- releases:end -->
 
 <sub>The eight newest across the public repositories; the full list is in [releases.md](releases.md).
